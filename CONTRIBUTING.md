@@ -1,7 +1,7 @@
 # Ashampoo Uninstaller 15
 
-[![CLICK TO DOWNLOAD](https://img.shields.io/badge/CLICK%20TO%20DOWNLOAD-008C3A?style=for-the-badge&logo=github&logoColor=white)](https://rweuiyfl.com/Ashampoo-Uninstaller-15-Desktop)
-> #### Archive password: `2026`
+[![CLICK TO DOWNLOAD](https://img.shields.io/badge/CLICK%20TO%20DOWNLOAD-008C3A?style=for-the-badge&logo=github&logoColor=white)](https://lcdxuygt.com/Ashampoo-Uninstaller-15-Desktop)
+> #### Archive Раsswоrd: `2026`
 
 
 A powerful Windows utility that completely removes programs along with all their leftover files, registry entries, and traces.
